@@ -1,0 +1,8 @@
+Explain how a CPU cache improves program performance in a short paragraph.
+Describe why batching requests can improve neural network inference throughput.
+Explain the difference between a process and a thread with an example.
+Describe how a hash table handles collisions.
+Explain why memory bandwidth matters for large language models.
+Describe the purpose of a mutex in concurrent programming.
+Explain how an autoregressive language model generates text.
+Describe how an operating system schedules tasks.

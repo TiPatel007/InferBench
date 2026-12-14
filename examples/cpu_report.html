@@ -1,0 +1,515 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>InferBench | Benchmark report</title><style>
+    *{box-sizing:border-box}body{background:#101318;color:#e8edf2;font:15px system-ui;margin:0;padding:40px max(20px,5vw)}header{border-bottom:1px solid #303944;padding-bottom:24px}h1{font-size:40px;margin:4px 0;letter-spacing:-1.5px}h2{font-size:20px}small,.muted{color:#a1acb7}.eyebrow{color:#a6db64;font-weight:700;letter-spacing:2px;font-size:12px}.panel{background:#191e25;border:1px solid #303944;border-radius:12px;padding:22px;margin-top:24px}.warning{color:#ffda91;background:#302619;padding:14px;border-radius:6px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:12px;vertical-align:top;border-bottom:1px solid #303944}th{color:#a6db64;white-space:nowrap}.barrow{display:grid;grid-template-columns:minmax(140px,1fr) 2fr 80px;align-items:center;gap:14px;margin:15px 0;font-size:12px}.track{height:12px;background:#343c46;border-radius:8px;overflow:hidden}.track i{display:block;height:100%;background:#83c54a;border-radius:8px}pre{white-space:pre-wrap;font-size:12px}details{margin:12px 0}footer{margin-top:24px;color:#a1acb7;font-size:12px}@media(max-width:650px){body{padding:18px}.barrow{grid-template-columns:1fr 1fr 50px}}
+    </style><body><header><div class="eyebrow">INFERBENCH / PERFORMANCE ENGINEERING</div><h1>Inference benchmark report</h1><div class="muted">Reproducible workload comparison · client-observed metrics</div></header><section class="panel"><h2>Output throughput · tokens/s</h2><div class="barrow"><span>torch-tiny / tiny-random-transformer / c=1 / max=8</span><div class="track"><i style="width:83.18%"></i></div><b>1,314.81</b></div><div class="barrow"><span>torch-tiny / tiny-random-transformer / c=1 / max=32</span><div class="track"><i style="width:79.17%"></i></div><b>1,251.30</b></div><div class="barrow"><span>torch-tiny / tiny-random-transformer / c=4 / max=8</span><div class="track"><i style="width:88.49%"></i></div><b>1,398.75</b></div><div class="barrow"><span>torch-tiny / tiny-random-transformer / c=4 / max=32</span><div class="track"><i style="width:88.20%"></i></div><b>1,394.11</b></div><div class="barrow"><span>torch-tiny / tiny-random-transformer / c=1 / max=8</span><div class="track"><i style="width:97.02%"></i></div><b>1,533.45</b></div><div class="barrow"><span>torch-tiny / tiny-random-transformer / c=1 / max=32</span><div class="track"><i style="width:87.71%"></i></div><b>1,386.35</b></div><div class="barrow"><span>torch-tiny / tiny-random-transformer / c=4 / max=8</span><div class="track"><i style="width:100.00%"></i></div><b>1,580.61</b></div><div class="barrow"><span>torch-tiny / tiny-random-transformer / c=4 / max=32</span><div class="track"><i style="width:87.34%"></i></div><b>1,380.58</b></div></section><section class="panel"><h2>Benchmark summary</h2><div class="scroll"><table><thead><tr><th>Configuration</th><th>Data type</th><th>Success</th><th>Tokens/s</th><th>Req/s</th><th>TTFT p50 ms</th><th>TTFT p95 ms</th><th>Latency p95 ms</th><th>TPOT p95 ms</th><th>Sampled GPU memory</th></tr></thead><tbody><tr><td>torch-tiny / tiny-random-transformer / c=1 / max=8</td><td>Measured / toy model</td><td>12/12</td><td>1,314.81</td><td>164.35</td><td>0.79</td><td>1.07</td><td>7.00</td><td>0.86</td><td>Not measured</td></tr><tr><td>torch-tiny / tiny-random-transformer / c=1 / max=32</td><td>Measured / toy model</td><td>12/12</td><td>1,251.30</td><td>39.10</td><td>0.79</td><td>2.14</td><td>31.40</td><td>0.98</td><td>Not measured</td></tr><tr><td>torch-tiny / tiny-random-transformer / c=4 / max=8</td><td>Measured / toy model</td><td>12/12</td><td>1,398.75</td><td>174.84</td><td>17.55</td><td>20.12</td><td>24.34</td><td>0.88</td><td>Not measured</td></tr><tr><td>torch-tiny / tiny-random-transformer / c=4 / max=32</td><td>Measured / toy model</td><td>12/12</td><td>1,394.11</td><td>43.57</td><td>65.95</td><td>77.84</td><td>95.74</td><td>0.85</td><td>Not measured</td></tr><tr><td>torch-tiny / tiny-random-transformer / c=1 / max=8</td><td>Measured / toy model</td><td>12/12</td><td>1,533.45</td><td>191.68</td><td>0.67</td><td>0.85</td><td>5.98</td><td>0.74</td><td>Not measured</td></tr><tr><td>torch-tiny / tiny-random-transformer / c=1 / max=32</td><td>Measured / toy model</td><td>12/12</td><td>1,386.35</td><td>43.32</td><td>0.75</td><td>0.83</td><td>27.07</td><td>0.85</td><td>Not measured</td></tr><tr><td>torch-tiny / tiny-random-transformer / c=4 / max=8</td><td>Measured / toy model</td><td>12/12</td><td>1,580.61</td><td>197.58</td><td>15.07</td><td>17.46</td><td>20.97</td><td>0.72</td><td>Not measured</td></tr><tr><td>torch-tiny / tiny-random-transformer / c=4 / max=32</td><td>Measured / toy model</td><td>12/12</td><td>1,380.58</td><td>43.14</td><td>68.22</td><td>77.06</td><td>95.96</td><td>0.83</td><td>Not measured</td></tr></tbody></table></div><p class="muted">Only successful requests contribute latency statistics. Missing token counts suppress aggregate token throughput. HTTP TTFT measures the first nonempty text chunk, not necessarily the first token. GPU memory is device-wide, sampled, and only for the client host.</p></section><section class="panel"><h2>Reproducibility & configuration</h2><details><summary>torch-tiny / tiny-random-transformer / concurrency 1</summary><pre>{
+  &quot;summary&quot;: {
+    &quot;requests&quot;: 12,
+    &quot;successful&quot;: 12,
+    &quot;failed&quot;: 0,
+    &quot;elapsed_s&quot;: 0.0730143970000654,
+    &quot;requests_per_s&quot;: 164.35114844527513,
+    &quot;output_tokens&quot;: 96,
+    &quot;output_tokens_per_s&quot;: 1314.809187562201,
+    &quot;token_count_coverage&quot;: 12,
+    &quot;token_sources&quot;: [
+      &quot;byte_token_ids&quot;
+    ],
+    &quot;latency&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 6.3147,
+      &quot;p95_ms&quot;: 6.9978,
+      &quot;p99_ms&quot;: 7.0915
+    },
+    &quot;ttft&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 0.7931,
+      &quot;p95_ms&quot;: 1.0658,
+      &quot;p99_ms&quot;: 1.1052
+    },
+    &quot;tpot&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 0.772,
+      &quot;p95_ms&quot;: 0.8569,
+      &quot;p99_ms&quot;: 0.8577
+    }
+  },
+  &quot;gpu_peaks&quot;: {},
+  &quot;config&quot;: {
+    &quot;backend&quot;: &quot;torch-tiny&quot;,
+    &quot;model&quot;: &quot;tiny-random-transformer&quot;,
+    &quot;requests&quot;: 12,
+    &quot;concurrency&quot;: 1,
+    &quot;max_tokens&quot;: 8,
+    &quot;warmup&quot;: 2,
+    &quot;repeat&quot;: 1,
+    &quot;seed&quot;: 42,
+    &quot;temperature&quot;: 0,
+    &quot;prompt_sha256&quot;: &quot;4969e3f8d0613d650a9c51dcd6b2797c601b5c89b0d569838cd64b74a4bef42d&quot;,
+    &quot;timing&quot;: &quot;first generated token; exact token-count TPOT; local worker wait included; no KV cache&quot;,
+    &quot;device&quot;: &quot;cpu&quot;,
+    &quot;dtype&quot;: &quot;float32&quot;,
+    &quot;revision&quot;: null,
+    &quot;parameter_count&quot;: 231040,
+    &quot;base_url&quot;: null,
+    &quot;gpu_monitor&quot;: false,
+    &quot;server_notes&quot;: &quot;&quot;,
+    &quot;timeout_s&quot;: null
+  },
+  &quot;environment&quot;: {
+    &quot;python&quot;: &quot;3.13.5&quot;,
+    &quot;platform&quot;: &quot;Linux-6.18.64-x86_64-with-glibc2.41&quot;,
+    &quot;machine&quot;: &quot;x86_64&quot;,
+    &quot;client_packages&quot;: {
+      &quot;httpx&quot;: &quot;0.28.1&quot;,
+      &quot;torch&quot;: &quot;2.10.0+cpu&quot;
+    }
+  },
+  &quot;timestamp_utc&quot;: &quot;2026-12-11T20:06:04.582305+00:00&quot;
+}</pre></details><details><summary>torch-tiny / tiny-random-transformer / concurrency 1</summary><pre>{
+  &quot;summary&quot;: {
+    &quot;requests&quot;: 12,
+    &quot;successful&quot;: 12,
+    &quot;failed&quot;: 0,
+    &quot;elapsed_s&quot;: 0.3068808519999493,
+    &quot;requests_per_s&quot;: 39.10312397073892,
+    &quot;output_tokens&quot;: 384,
+    &quot;output_tokens_per_s&quot;: 1251.2999670636455,
+    &quot;token_count_coverage&quot;: 12,
+    &quot;token_sources&quot;: [
+      &quot;byte_token_ids&quot;
+    ],
+    &quot;latency&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 25.7801,
+      &quot;p95_ms&quot;: 31.3986,
+      &quot;p99_ms&quot;: 31.5797
+    },
+    &quot;ttft&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 0.787,
+      &quot;p95_ms&quot;: 2.1389,
+      &quot;p99_ms&quot;: 3.1803
+    },
+    &quot;tpot&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 0.8012,
+      &quot;p95_ms&quot;: 0.9843,
+      &quot;p99_ms&quot;: 0.99
+    }
+  },
+  &quot;gpu_peaks&quot;: {},
+  &quot;config&quot;: {
+    &quot;backend&quot;: &quot;torch-tiny&quot;,
+    &quot;model&quot;: &quot;tiny-random-transformer&quot;,
+    &quot;requests&quot;: 12,
+    &quot;concurrency&quot;: 1,
+    &quot;max_tokens&quot;: 32,
+    &quot;warmup&quot;: 2,
+    &quot;repeat&quot;: 1,
+    &quot;seed&quot;: 42,
+    &quot;temperature&quot;: 0,
+    &quot;prompt_sha256&quot;: &quot;4969e3f8d0613d650a9c51dcd6b2797c601b5c89b0d569838cd64b74a4bef42d&quot;,
+    &quot;timing&quot;: &quot;first generated token; exact token-count TPOT; local worker wait included; no KV cache&quot;,
+    &quot;device&quot;: &quot;cpu&quot;,
+    &quot;dtype&quot;: &quot;float32&quot;,
+    &quot;revision&quot;: null,
+    &quot;parameter_count&quot;: 231040,
+    &quot;base_url&quot;: null,
+    &quot;gpu_monitor&quot;: false,
+    &quot;server_notes&quot;: &quot;&quot;,
+    &quot;timeout_s&quot;: null
+  },
+  &quot;environment&quot;: {
+    &quot;python&quot;: &quot;3.13.5&quot;,
+    &quot;platform&quot;: &quot;Linux-6.18.64-x86_64-with-glibc2.41&quot;,
+    &quot;machine&quot;: &quot;x86_64&quot;,
+    &quot;client_packages&quot;: {
+      &quot;httpx&quot;: &quot;0.28.1&quot;,
+      &quot;torch&quot;: &quot;2.10.0+cpu&quot;
+    }
+  },
+  &quot;timestamp_utc&quot;: &quot;2026-12-11T20:06:04.953375+00:00&quot;
+}</pre></details><details><summary>torch-tiny / tiny-random-transformer / concurrency 4</summary><pre>{
+  &quot;summary&quot;: {
+    &quot;requests&quot;: 12,
+    &quot;successful&quot;: 12,
+    &quot;failed&quot;: 0,
+    &quot;elapsed_s&quot;: 0.0686325990000114,
+    &quot;requests_per_s&quot;: 174.8440271072644,
+    &quot;output_tokens&quot;: 96,
+    &quot;output_tokens_per_s&quot;: 1398.7522168581152,
+    &quot;token_count_coverage&quot;: 12,
+    &quot;token_sources&quot;: [
+      &quot;byte_token_ids&quot;
+    ],
+    &quot;latency&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 21.7601,
+      &quot;p95_ms&quot;: 24.3385,
+      &quot;p99_ms&quot;: 24.6172
+    },
+    &quot;ttft&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 17.5488,
+      &quot;p95_ms&quot;: 20.1178,
+      &quot;p99_ms&quot;: 20.9066
+    },
+    &quot;tpot&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 0.6674,
+      &quot;p95_ms&quot;: 0.8783,
+      &quot;p99_ms&quot;: 0.9588
+    }
+  },
+  &quot;gpu_peaks&quot;: {},
+  &quot;config&quot;: {
+    &quot;backend&quot;: &quot;torch-tiny&quot;,
+    &quot;model&quot;: &quot;tiny-random-transformer&quot;,
+    &quot;requests&quot;: 12,
+    &quot;concurrency&quot;: 4,
+    &quot;max_tokens&quot;: 8,
+    &quot;warmup&quot;: 2,
+    &quot;repeat&quot;: 1,
+    &quot;seed&quot;: 42,
+    &quot;temperature&quot;: 0,
+    &quot;prompt_sha256&quot;: &quot;4969e3f8d0613d650a9c51dcd6b2797c601b5c89b0d569838cd64b74a4bef42d&quot;,
+    &quot;timing&quot;: &quot;first generated token; exact token-count TPOT; local worker wait included; no KV cache&quot;,
+    &quot;device&quot;: &quot;cpu&quot;,
+    &quot;dtype&quot;: &quot;float32&quot;,
+    &quot;revision&quot;: null,
+    &quot;parameter_count&quot;: 231040,
+    &quot;base_url&quot;: null,
+    &quot;gpu_monitor&quot;: false,
+    &quot;server_notes&quot;: &quot;&quot;,
+    &quot;timeout_s&quot;: null
+  },
+  &quot;environment&quot;: {
+    &quot;python&quot;: &quot;3.13.5&quot;,
+    &quot;platform&quot;: &quot;Linux-6.18.64-x86_64-with-glibc2.41&quot;,
+    &quot;machine&quot;: &quot;x86_64&quot;,
+    &quot;client_packages&quot;: {
+      &quot;httpx&quot;: &quot;0.28.1&quot;,
+      &quot;torch&quot;: &quot;2.10.0+cpu&quot;
+    }
+  },
+  &quot;timestamp_utc&quot;: &quot;2026-12-11T20:06:05.037054+00:00&quot;
+}</pre></details><details><summary>torch-tiny / tiny-random-transformer / concurrency 4</summary><pre>{
+  &quot;summary&quot;: {
+    &quot;requests&quot;: 12,
+    &quot;successful&quot;: 12,
+    &quot;failed&quot;: 0,
+    &quot;elapsed_s&quot;: 0.27544447100001435,
+    &quot;requests_per_s&quot;: 43.56594981352657,
+    &quot;output_tokens&quot;: 384,
+    &quot;output_tokens_per_s&quot;: 1394.1103940328503,
+    &quot;token_count_coverage&quot;: 12,
+    &quot;token_sources&quot;: [
+      &quot;byte_token_ids&quot;
+    ],
+    &quot;latency&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 86.6686,
+      &quot;p95_ms&quot;: 95.7428,
+      &quot;p99_ms&quot;: 95.8122
+    },
+    &quot;ttft&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 65.9528,
+      &quot;p95_ms&quot;: 77.8378,
+      &quot;p99_ms&quot;: 77.9493
+    },
+    &quot;tpot&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 0.7293,
+      &quot;p95_ms&quot;: 0.8469,
+      &quot;p99_ms&quot;: 0.8576
+    }
+  },
+  &quot;gpu_peaks&quot;: {},
+  &quot;config&quot;: {
+    &quot;backend&quot;: &quot;torch-tiny&quot;,
+    &quot;model&quot;: &quot;tiny-random-transformer&quot;,
+    &quot;requests&quot;: 12,
+    &quot;concurrency&quot;: 4,
+    &quot;max_tokens&quot;: 32,
+    &quot;warmup&quot;: 2,
+    &quot;repeat&quot;: 1,
+    &quot;seed&quot;: 42,
+    &quot;temperature&quot;: 0,
+    &quot;prompt_sha256&quot;: &quot;4969e3f8d0613d650a9c51dcd6b2797c601b5c89b0d569838cd64b74a4bef42d&quot;,
+    &quot;timing&quot;: &quot;first generated token; exact token-count TPOT; local worker wait included; no KV cache&quot;,
+    &quot;device&quot;: &quot;cpu&quot;,
+    &quot;dtype&quot;: &quot;float32&quot;,
+    &quot;revision&quot;: null,
+    &quot;parameter_count&quot;: 231040,
+    &quot;base_url&quot;: null,
+    &quot;gpu_monitor&quot;: false,
+    &quot;server_notes&quot;: &quot;&quot;,
+    &quot;timeout_s&quot;: null
+  },
+  &quot;environment&quot;: {
+    &quot;python&quot;: &quot;3.13.5&quot;,
+    &quot;platform&quot;: &quot;Linux-6.18.64-x86_64-with-glibc2.41&quot;,
+    &quot;machine&quot;: &quot;x86_64&quot;,
+    &quot;client_packages&quot;: {
+      &quot;httpx&quot;: &quot;0.28.1&quot;,
+      &quot;torch&quot;: &quot;2.10.0+cpu&quot;
+    }
+  },
+  &quot;timestamp_utc&quot;: &quot;2026-12-11T20:06:05.366551+00:00&quot;
+}</pre></details><details><summary>torch-tiny / tiny-random-transformer / concurrency 1</summary><pre>{
+  &quot;summary&quot;: {
+    &quot;requests&quot;: 12,
+    &quot;successful&quot;: 12,
+    &quot;failed&quot;: 0,
+    &quot;elapsed_s&quot;: 0.06260377600005995,
+    &quot;requests_per_s&quot;: 191.6817285907564,
+    &quot;output_tokens&quot;: 96,
+    &quot;output_tokens_per_s&quot;: 1533.4538287260511,
+    &quot;token_count_coverage&quot;: 12,
+    &quot;token_sources&quot;: [
+      &quot;byte_token_ids&quot;
+    ],
+    &quot;latency&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 5.2675,
+      &quot;p95_ms&quot;: 5.9794,
+      &quot;p99_ms&quot;: 6.1918
+    },
+    &quot;ttft&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 0.6728,
+      &quot;p95_ms&quot;: 0.8486,
+      &quot;p99_ms&quot;: 0.8746
+    },
+    &quot;tpot&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 0.6494,
+      &quot;p95_ms&quot;: 0.7379,
+      &quot;p99_ms&quot;: 0.7666
+    }
+  },
+  &quot;gpu_peaks&quot;: {},
+  &quot;config&quot;: {
+    &quot;backend&quot;: &quot;torch-tiny&quot;,
+    &quot;model&quot;: &quot;tiny-random-transformer&quot;,
+    &quot;requests&quot;: 12,
+    &quot;concurrency&quot;: 1,
+    &quot;max_tokens&quot;: 8,
+    &quot;warmup&quot;: 2,
+    &quot;repeat&quot;: 2,
+    &quot;seed&quot;: 42,
+    &quot;temperature&quot;: 0,
+    &quot;prompt_sha256&quot;: &quot;4969e3f8d0613d650a9c51dcd6b2797c601b5c89b0d569838cd64b74a4bef42d&quot;,
+    &quot;timing&quot;: &quot;first generated token; exact token-count TPOT; local worker wait included; no KV cache&quot;,
+    &quot;device&quot;: &quot;cpu&quot;,
+    &quot;dtype&quot;: &quot;float32&quot;,
+    &quot;revision&quot;: null,
+    &quot;parameter_count&quot;: 231040,
+    &quot;base_url&quot;: null,
+    &quot;gpu_monitor&quot;: false,
+    &quot;server_notes&quot;: &quot;&quot;,
+    &quot;timeout_s&quot;: null
+  },
+  &quot;environment&quot;: {
+    &quot;python&quot;: &quot;3.13.5&quot;,
+    &quot;platform&quot;: &quot;Linux-6.18.64-x86_64-with-glibc2.41&quot;,
+    &quot;machine&quot;: &quot;x86_64&quot;,
+    &quot;client_packages&quot;: {
+      &quot;httpx&quot;: &quot;0.28.1&quot;,
+      &quot;torch&quot;: &quot;2.10.0+cpu&quot;
+    }
+  },
+  &quot;timestamp_utc&quot;: &quot;2026-12-11T20:06:05.445099+00:00&quot;
+}</pre></details><details><summary>torch-tiny / tiny-random-transformer / concurrency 1</summary><pre>{
+  &quot;summary&quot;: {
+    &quot;requests&quot;: 12,
+    &quot;successful&quot;: 12,
+    &quot;failed&quot;: 0,
+    &quot;elapsed_s&quot;: 0.2769861450000235,
+    &quot;requests_per_s&quot;: 43.32346659432724,
+    &quot;output_tokens&quot;: 384,
+    &quot;output_tokens_per_s&quot;: 1386.3509310184718,
+    &quot;token_count_coverage&quot;: 12,
+    &quot;token_sources&quot;: [
+      &quot;byte_token_ids&quot;
+    ],
+    &quot;latency&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 23.1828,
+      &quot;p95_ms&quot;: 27.0677,
+      &quot;p99_ms&quot;: 27.5194
+    },
+    &quot;ttft&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 0.7538,
+      &quot;p95_ms&quot;: 0.834,
+      &quot;p99_ms&quot;: 0.8444
+    },
+    &quot;tpot&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 0.723,
+      &quot;p95_ms&quot;: 0.8457,
+      &quot;p99_ms&quot;: 0.8607
+    }
+  },
+  &quot;gpu_peaks&quot;: {},
+  &quot;config&quot;: {
+    &quot;backend&quot;: &quot;torch-tiny&quot;,
+    &quot;model&quot;: &quot;tiny-random-transformer&quot;,
+    &quot;requests&quot;: 12,
+    &quot;concurrency&quot;: 1,
+    &quot;max_tokens&quot;: 32,
+    &quot;warmup&quot;: 2,
+    &quot;repeat&quot;: 2,
+    &quot;seed&quot;: 42,
+    &quot;temperature&quot;: 0,
+    &quot;prompt_sha256&quot;: &quot;4969e3f8d0613d650a9c51dcd6b2797c601b5c89b0d569838cd64b74a4bef42d&quot;,
+    &quot;timing&quot;: &quot;first generated token; exact token-count TPOT; local worker wait included; no KV cache&quot;,
+    &quot;device&quot;: &quot;cpu&quot;,
+    &quot;dtype&quot;: &quot;float32&quot;,
+    &quot;revision&quot;: null,
+    &quot;parameter_count&quot;: 231040,
+    &quot;base_url&quot;: null,
+    &quot;gpu_monitor&quot;: false,
+    &quot;server_notes&quot;: &quot;&quot;,
+    &quot;timeout_s&quot;: null
+  },
+  &quot;environment&quot;: {
+    &quot;python&quot;: &quot;3.13.5&quot;,
+    &quot;platform&quot;: &quot;Linux-6.18.64-x86_64-with-glibc2.41&quot;,
+    &quot;machine&quot;: &quot;x86_64&quot;,
+    &quot;client_packages&quot;: {
+      &quot;httpx&quot;: &quot;0.28.1&quot;,
+      &quot;torch&quot;: &quot;2.10.0+cpu&quot;
+    }
+  },
+  &quot;timestamp_utc&quot;: &quot;2026-12-11T20:06:05.776974+00:00&quot;
+}</pre></details><details><summary>torch-tiny / tiny-random-transformer / concurrency 4</summary><pre>{
+  &quot;summary&quot;: {
+    &quot;requests&quot;: 12,
+    &quot;successful&quot;: 12,
+    &quot;failed&quot;: 0,
+    &quot;elapsed_s&quot;: 0.060736152999993465,
+    &quot;requests_per_s&quot;: 197.57589849329594,
+    &quot;output_tokens&quot;: 96,
+    &quot;output_tokens_per_s&quot;: 1580.6071879463675,
+    &quot;token_count_coverage&quot;: 12,
+    &quot;token_sources&quot;: [
+      &quot;byte_token_ids&quot;
+    ],
+    &quot;latency&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 19.4877,
+      &quot;p95_ms&quot;: 20.9716,
+      &quot;p99_ms&quot;: 21.0957
+    },
+    &quot;ttft&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 15.0713,
+      &quot;p95_ms&quot;: 17.4581,
+      &quot;p99_ms&quot;: 17.7728
+    },
+    &quot;tpot&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 0.62,
+      &quot;p95_ms&quot;: 0.7189,
+      &quot;p99_ms&quot;: 0.7296
+    }
+  },
+  &quot;gpu_peaks&quot;: {},
+  &quot;config&quot;: {
+    &quot;backend&quot;: &quot;torch-tiny&quot;,
+    &quot;model&quot;: &quot;tiny-random-transformer&quot;,
+    &quot;requests&quot;: 12,
+    &quot;concurrency&quot;: 4,
+    &quot;max_tokens&quot;: 8,
+    &quot;warmup&quot;: 2,
+    &quot;repeat&quot;: 2,
+    &quot;seed&quot;: 42,
+    &quot;temperature&quot;: 0,
+    &quot;prompt_sha256&quot;: &quot;4969e3f8d0613d650a9c51dcd6b2797c601b5c89b0d569838cd64b74a4bef42d&quot;,
+    &quot;timing&quot;: &quot;first generated token; exact token-count TPOT; local worker wait included; no KV cache&quot;,
+    &quot;device&quot;: &quot;cpu&quot;,
+    &quot;dtype&quot;: &quot;float32&quot;,
+    &quot;revision&quot;: null,
+    &quot;parameter_count&quot;: 231040,
+    &quot;base_url&quot;: null,
+    &quot;gpu_monitor&quot;: false,
+    &quot;server_notes&quot;: &quot;&quot;,
+    &quot;timeout_s&quot;: null
+  },
+  &quot;environment&quot;: {
+    &quot;python&quot;: &quot;3.13.5&quot;,
+    &quot;platform&quot;: &quot;Linux-6.18.64-x86_64-with-glibc2.41&quot;,
+    &quot;machine&quot;: &quot;x86_64&quot;,
+    &quot;client_packages&quot;: {
+      &quot;httpx&quot;: &quot;0.28.1&quot;,
+      &quot;torch&quot;: &quot;2.10.0+cpu&quot;
+    }
+  },
+  &quot;timestamp_utc&quot;: &quot;2026-12-11T20:06:05.851440+00:00&quot;
+}</pre></details><details><summary>torch-tiny / tiny-random-transformer / concurrency 4</summary><pre>{
+  &quot;summary&quot;: {
+    &quot;requests&quot;: 12,
+    &quot;successful&quot;: 12,
+    &quot;failed&quot;: 0,
+    &quot;elapsed_s&quot;: 0.27814407100004246,
+    &quot;requests_per_s&quot;: 43.14310909758047,
+    &quot;output_tokens&quot;: 384,
+    &quot;output_tokens_per_s&quot;: 1380.579491122575,
+    &quot;token_count_coverage&quot;: 12,
+    &quot;token_sources&quot;: [
+      &quot;byte_token_ids&quot;
+    ],
+    &quot;latency&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 89.7215,
+      &quot;p95_ms&quot;: 95.9581,
+      &quot;p99_ms&quot;: 96.6358
+    },
+    &quot;ttft&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 68.2159,
+      &quot;p95_ms&quot;: 77.0637,
+      &quot;p99_ms&quot;: 77.5492
+    },
+    &quot;tpot&quot;: {
+      &quot;count&quot;: 12,
+      &quot;p50_ms&quot;: 0.7377,
+      &quot;p95_ms&quot;: 0.8264,
+      &quot;p99_ms&quot;: 0.831
+    }
+  },
+  &quot;gpu_peaks&quot;: {},
+  &quot;config&quot;: {
+    &quot;backend&quot;: &quot;torch-tiny&quot;,
+    &quot;model&quot;: &quot;tiny-random-transformer&quot;,
+    &quot;requests&quot;: 12,
+    &quot;concurrency&quot;: 4,
+    &quot;max_tokens&quot;: 32,
+    &quot;warmup&quot;: 2,
+    &quot;repeat&quot;: 2,
+    &quot;seed&quot;: 42,
+    &quot;temperature&quot;: 0,
+    &quot;prompt_sha256&quot;: &quot;4969e3f8d0613d650a9c51dcd6b2797c601b5c89b0d569838cd64b74a4bef42d&quot;,
+    &quot;timing&quot;: &quot;first generated token; exact token-count TPOT; local worker wait included; no KV cache&quot;,
+    &quot;device&quot;: &quot;cpu&quot;,
+    &quot;dtype&quot;: &quot;float32&quot;,
+    &quot;revision&quot;: null,
+    &quot;parameter_count&quot;: 231040,
+    &quot;base_url&quot;: null,
+    &quot;gpu_monitor&quot;: false,
+    &quot;server_notes&quot;: &quot;&quot;,
+    &quot;timeout_s&quot;: null
+  },
+  &quot;environment&quot;: {
+    &quot;python&quot;: &quot;3.13.5&quot;,
+    &quot;platform&quot;: &quot;Linux-6.18.64-x86_64-with-glibc2.41&quot;,
+    &quot;machine&quot;: &quot;x86_64&quot;,
+    &quot;client_packages&quot;: {
+      &quot;httpx&quot;: &quot;0.28.1&quot;,
+      &quot;torch&quot;: &quot;2.10.0+cpu&quot;
+    }
+  },
+  &quot;timestamp_utc&quot;: &quot;2026-12-11T20:06:06.183918+00:00&quot;
+}</pre></details></section><footer>InferBench v0.1 · Not an official NVIDIA or MLPerf benchmark.</footer></body></html>
